@@ -1,0 +1,1 @@
+![](https://travis-ci.org/tzutalin/labelImg.svg?branch=master)
