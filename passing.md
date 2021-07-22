@@ -1,1 +1,1 @@
-[tzutalin/labelImg](https://api.travis-ci.org/tzutalin/labelImg.svg?branch=master)
+[build](https://api.travis-ci.org/tzutalin/labelImg.svg?branch=master)
