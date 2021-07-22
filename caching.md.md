@@ -1,0 +1,1 @@
+https://travis-ci.com/Apidwalin/tzutalin-labelImg-master.svg?branch=master
