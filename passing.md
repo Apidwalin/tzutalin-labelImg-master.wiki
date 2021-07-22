@@ -1,0 +1,1 @@
+passing[https://api.travis-ci.org/tzutalin/labelImg.svg?branch=master](https://api.travis-ci.org/tzutalin/labelImg.svg?branch=master)
